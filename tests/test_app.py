@@ -22,6 +22,7 @@ def browser():
 def test_homepage(browser):
     browser.get('http://web:5000')
     assert 'Student Management' in browser.title
+    assert False
 
 
 def test_add_student(browser):
