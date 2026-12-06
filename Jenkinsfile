@@ -2,7 +2,7 @@ pipeline {
     agent any
     options { disableConcurrentBuilds(); skipDefaultCheckout() }
     triggers { githubPush() }
-    parameters { string(name: 'EMAIL_TO', defaultValue: '', description: 'Recipient email') }
+  parameters { string(name: 'EMAIL_TO', defaultValue: 'mj6647321@gmail.com', description: 'Recipient email') }
     environment { DB_PASSWORD = credentials('student-db-password') }
     stages {
         stage('Code Linting') {
